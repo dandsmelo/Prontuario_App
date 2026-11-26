@@ -6,6 +6,7 @@ import { IPatient } from '../../types/Patient';
 import Button from '../../components/Button/Button';
 import { FiSearch } from 'react-icons/fi';
 import { usePatient } from '../../hooks/usePatient';
+import { BsPeopleFill } from 'react-icons/bs';
 
 const PatientList: React.FC = () => {
   const [patients, setPatients] = useState<IPatient[]>([]);
@@ -56,7 +57,13 @@ const PatientList: React.FC = () => {
     <>
       <TopBar />
       <div className="patient-list-container">
-        <h1 className="patient-list-title">Pacientes</h1>
+        <div className="patient-list-title-content">
+          <div className="patient-list-icon">
+            <BsPeopleFill />
+          </div>
+          <h1 className="patient-list-title">Pacientes</h1>
+        </div>
+
         <div className="search-patients-container">
           <div className="search-patients">
             <FiSearch className="search-patient-icon" />

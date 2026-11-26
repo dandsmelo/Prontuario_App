@@ -1,9 +1,36 @@
 .patient-list-container {
-    margin: 100px 150px;
+    margin: 30px 80px;
+}
+
+.patient-list-title-content {
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.patient-list-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    width: 50px;
+    border-radius: 10px;
+    background-color: #6C83F5;
+    opacity: 50%;
+}
+
+.patient-list-icon svg {
+    color: #1717D9;
+    fill: #1717D9;
+    opacity: 100%;
+    font-size: 20px;
 }
 
 .patient-list-title {
-    font-weight: 500;
+    font-weight: bold;
+    font-size: 28px;
+    color: #171B35;
 }
 
 .search-patients-container {
@@ -21,6 +48,8 @@
     display: flex;
     align-items: center;
     padding: 0 20px;
+    font-size: 14px;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .search-patient-icon {
@@ -34,13 +63,14 @@
     outline: none;
     border: none;
     width: 100%;
-    border-right: 1px solid #636363;
+    border-right: 1px solid #6C83F5;
 }
 
 .search-patient-select {
     border: none;
     background-color: white;
     padding: 5px 10px;
+    cursor: pointer;
 }
 
 .patient-table-container {
@@ -50,11 +80,15 @@
 .patient-table {
     margin-top: 50px;
     width: 100%;
-    border-collapse: collapse;
+    border-collapse: separate;
+    border-spacing: 0;
     text-align: left;
     background-color: white;
     border-radius: 5px;
     overflow: hidden;
+    table-layout: auto;
+    padding: 10px;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .patients-table-header,
@@ -63,18 +97,28 @@
 }
 
 .patients-table-header {
-    height: 55px;
+    border-radius: 10px;
+    background-color: #eceef8;
 }
 
 .patients-table-th {
     padding: 15px 0 15px 35px;
-    background-color: white;
-    font-size: 18px;
-    font-weight: 500;
+    background: #eceef8;
+    font-size: 15px;
+    font-weight: bold;
+    color: #171B35;
+}
+
+.patients-table-th:first-child {
+    border-radius: 10px 0 0 5px;
+}
+
+.patients-table-th:last-child {
+    border-radius: 0 5px 5px 0;
 }
 
 .patients-table-tr:hover {
-    background-color: #cbcbcb;
+    background-color: #eceef8;
     transition: 0.25s;
 }
 
@@ -82,11 +126,14 @@
     border: none;
     width: 100%;
     height: 55px;
+    border-top: 1px solid #fafafa;
 }
 
 .patients-table-td {
+    font-size: 14px;
     padding-left: 35px;
     height: 50px;
     cursor: pointer;
     width: 25%;
+    border-bottom: 1px solid #eceef8;
 }
