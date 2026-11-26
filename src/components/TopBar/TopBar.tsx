@@ -3,10 +3,14 @@ import './topBar.css';
 import { Link, useNavigate } from 'react-router-dom';
 import { BsPeopleFill } from 'react-icons/bs';
 import { IoIosPaper } from 'react-icons/io';
+import { FaUser } from 'react-icons/fa';
+import { MdOutlineKeyboardArrowDown } from 'react-icons/md';
+import { useState } from 'react';
 
 function TopBar() {
   const navigate = useNavigate();
   const { logout, getDoctorName } = useAuth();
+  const [isLogoutOpen, setLogoutOpen] = useState<boolean>(false);
 
   const handleLogout = async () => {
     logout();
@@ -21,22 +25,38 @@ function TopBar() {
       <header className="topbar">
         <h3 className="logo">Prontuário+</h3>
         <div className="page-list-container">
-          <div className="page-list-item">
+          <Link to="/patientList" className="page-list-item">
             <BsPeopleFill className="icon" />
-            <Link to="/patientList" className="page-link">
-              Pacientes
-            </Link>
-          </div>
-          <div className="page-list-item">
+            <span className="page-link">Pacientes</span>
+          </Link>
+          <Link to="/attendanceList" className="page-list-item">
             <IoIosPaper className="icon" />
-            <Link to="/attendanceList" className="page-link">
-              Atendimentos
-            </Link>
-          </div>
+            <span className="page-link">Atendimentos</span>
+          </Link>
         </div>
-        <button className="logout-btn" onClick={handleLogout}>
-          {doctorFirstName}
-        </button>
+        <div
+          className="logout-content"
+          onClick={() => setLogoutOpen((prev) => !prev)}
+          onBlur={() => setLogoutOpen(false)}
+        >
+          <div className="logout-icon">
+            <FaUser />
+          </div>
+          <button className="logout-btn">{doctorFirstName}</button>
+          <MdOutlineKeyboardArrowDown />
+          {isLogoutOpen && (
+            <div
+              onClick={() => {
+                setLogoutOpen(false);
+                handleLogout();
+              }}
+              className="logout"
+              onMouseDown={(event) => event.preventDefault()}
+            >
+              <span>Sair</span>
+            </div>
+          )}
+        </div>
       </header>
     </>
   );

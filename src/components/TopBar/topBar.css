@@ -1,16 +1,17 @@
 .topbar {
     background-color: #ffff;
-    height: 50px;
-    margin-bottom: 20px;
+    height: 60px;
+    margin: 20px;
     display: flex;
-    width: 100%;
-    border-bottom: 1px solid #C4C4C4;
+    border-radius: 10px;
+    align-items: center;
     justify-content: space-between;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .logo {
     margin: 10px 20px;
-    color: #0208ba;
+    color: #1717D9;
 }
 
 .page-list-container {
@@ -19,13 +20,17 @@
     align-items: center;
     gap: 15px;
     color: #0000;
+    height: 100%;
+    font-size: 13.5px;
 }
 
 .page-list-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 5px;
+    gap: 8px;
+    height: 100%;
+    text-decoration: none;
 }
 
 .page-list-item:hover {
@@ -33,30 +38,85 @@
     -moz-transition: all 0.1s ease;
     -o-transition: all 0.1s ease;
     transition: all 0.1s ease;
-    border-bottom: 3px solid #0208ba;
+    border-bottom: 3px solid #1717D9;
+    border-radius: 5px 5px 0 0;
+}
+
+.page-list-item:hover svg,
+.page-list-item:hover .page-link {
+    color: #1717D9;
+    fill: #1717D9;
 }
 
 .icon {
-    font-size: 22px;
+    font-size: 18px;
 }
 
 .page-link {
-    text-decoration: none;
     font-weight: 500;
+}
+
+.logout-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-right: 20px;
+}
+
+.logout-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    padding: 8px;
+    background-color: #6C83F5;
+    opacity: 50%;
+}
+
+.logout-icon svg {
+    color: #1717D9;
+    fill: #1717D9;
+    font-size: 12px;
+    opacity: 100%;
 }
 
 .logout-btn {
     list-style: none;
-    margin-right: 20px;
     text-decoration: none;
     font-weight: 500;
     cursor: pointer;
     border: none;
     color: #000000;
     background: transparent;
+    font-size: 14px;
 }
 
 .logout-btn:hover {
     color: #213547;
     transition: 0.25s;
+}
+
+.logout {
+    position: absolute;
+    top: 60px;
+    right: 30px;
+    z-index: 3;
+    cursor: pointer;
+    padding: 10px;
+    border: 1px solid #fafafa;
+    border-radius: 10px;
+    background-color: #ffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
+}
+
+.logout span {
+    font-size: 14px;
+}
+
+.logout:hover span {
+    color: #f44336;
 }
