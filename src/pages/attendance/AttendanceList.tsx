@@ -10,6 +10,7 @@ import { IPatient } from '../../types/Patient';
 import { GoSortAsc } from 'react-icons/go';
 import { GoSortDesc } from 'react-icons/go';
 import Button from '../../components/Button/Button';
+import { IoIosPaper } from 'react-icons/io';
 
 const AttendanceList: React.FC = () => {
   const [attendances, setAttendances] = useState<IAttendance[]>([]);
@@ -69,7 +70,12 @@ const AttendanceList: React.FC = () => {
     <>
       <TopBar />
       <div className="attendance-list-container">
-        <h1 className="attendance-list-title">Atendimentos</h1>
+        <div className="attendance-list-title-content">
+          <div className="attendance-list-icon">
+            <IoIosPaper />
+          </div>
+          <h1 className="attendance-list-title">Atendimentos</h1>
+        </div>
         <div className="sort-attendances-container">
           <div className="search-attendance-container">
             Ordenar por

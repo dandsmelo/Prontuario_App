@@ -1,9 +1,37 @@
 .attendance-list-container {
-    margin: 100px 150px;
+    margin: 30px 80px;
+}
+
+.attendance-list-title-content {
+    gap: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
+.attendance-list-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    width: 50px;
+    border-radius: 10px;
+    background-color: #6C83F5;
+    opacity: 50%;
+}
+
+.attendance-list-icon svg {
+    color: #1717D9;
+    fill: #1717D9;
+    opacity: 100%;
+    font-size: 20px;
 }
 
 .attendance-list-title {
-    font-weight: 500;
+    font-weight: bold;
+    font-size: 28px;
+    color: #171B35;
 }
 
 .sort-attendances-container {
@@ -11,19 +39,30 @@
     justify-content: flex-end;
     gap: 10px;
     align-items: center;
+    width: max-content;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #ffff;
+    margin-top: 20px;
+    position: relative;
+    right: -1498px;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .search-attendance-container {
     display: flex;
     gap: 10px;
     align-items: center;
+    font-size: 14px;
 }
 
 .search-attendance-select {
-    border: 1px solid #636363;
+    border: 1px solid #dddddd;
     border-radius: 5px;
     background-color: white;
     padding: 5px 10px;
+    font-size: 14px;
+    cursor: pointer;
 }
 
 .attendance-order-button {
@@ -32,14 +71,15 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    border-radius: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .attendance-order-icon {
     font-size: 22px;
     font-weight: bold;
-    fill: white;
-    stroke: white;
+    fill: #ffff;
+    stroke: #ffff;
 }
 
 .attendance-table-container {
@@ -49,11 +89,15 @@
 .attendance-table {
     margin-top: 50px;
     width: 100%;
-    border-collapse: collapse;
+    border-collapse: separate;
+    border-spacing: 0;
     text-align: left;
     background-color: white;
     border-radius: 5px;
     overflow: hidden;
+    table-layout: auto;
+    padding: 10px;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .attendances-table-header,
@@ -62,18 +106,20 @@
 }
 
 .attendances-table-header {
-    height: 55px;
+    border-radius: 10px;
+    background-color: #eceef8;
 }
 
 .attendances-table-th {
     padding: 15px 0 15px 35px;
-    background-color: white;
-    font-size: 18px;
-    font-weight: 500;
+    background: #eceef8;
+    font-size: 15px;
+    font-weight: bold;
+    color: #171B35;
 }
 
 .attendances-table-tr:hover {
-    background-color: #cbcbcb;
+    background-color: #eceef8;
     transition: 0.25s;
 }
 
@@ -81,11 +127,14 @@
     border: none;
     width: 100%;
     height: 55px;
+    border-top: 1px solid #fafafa;
 }
 
 .attendances-table-td {
+    font-size: 14px;
     padding-left: 35px;
     height: 50px;
     cursor: pointer;
     width: 25%;
+    border-bottom: 1px solid #eceef8;
 }
