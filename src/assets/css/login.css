@@ -1,16 +1,18 @@
 .login-container {
   display: flex;
-  justify-content: center;
+  justify-content: space-around;
   align-items: center;
   height: 100vh;
   padding: 10px;
-  background-color: white;
+  background: linear-gradient(90deg,
+      #c3cdf8 0%,
+      #f4f8fc 40%,
+      #ffffff 60%);
 }
 
 .login-image-container {
   display: flex;
   justify-content: center;
-  width: 40%
 }
 
 .login-image {
@@ -28,27 +30,44 @@
 
 .login-form-wrapper {
   width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+}
+
+.login-logo-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+
+.login-logo {
+  color: #1717D9;
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.login-title {
+  font-weight: bold;
+  font-size: 30px;
+  color: #171B35;
+  width: 80%;
 }
 
 .login-form {
   margin: 20px 0;
-  width: 100%;
+  width: 80%;
 }
 
-a {
+.login-link {
+  color: #1717D9;
+  font-size: 14px;;
+  width: 80%;
+}
+
+.login-link:hover {
   color: #494949;
-}
-
-@media (max-width: 400px) {
-  .login-container {
-    display: grid;
-  }
-
-  .div-login {
-    width: 100%;
-  }
-
-  .img-login {
-    width: 350px;
-  }
 }

@@ -1,7 +1,31 @@
-.auth-input {
+.password-input {
   display: flex;
   flex-direction: column;
   margin-bottom: 20px;
+}
+
+.password-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.password-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  background-color: #d0d1f8;
+  border-radius: 5px;
+  width: max-content;
+}
+
+.password-icon svg {
+  color: #0208ba;
+  fill: #0208ba;
+  font-size: 20px;
 }
 
 .password-wrapper {
@@ -17,9 +41,16 @@
   padding: 0 45px 0 10px;
   border-radius: 5px;
   border-style: none;
-  border: 1px solid #0208ba;
+  border: 1px solid #dddd;
   transition: 0.25s;
   background-color: white;
+  appearance: none;
+  outline: none;
+
+  &:focus {
+    box-shadow: 0 0 0 3px rgba(91, 145, 167, 0.1);
+    border: 1px solid #0208ba;
+  }
 }
 
 .eye-btn {
@@ -30,4 +61,9 @@
   background: transparent;
   cursor: pointer;
   font-size: 20px;
+}
+
+.eye-btn svg {
+  color: #494949;
+  fill: #494949;
 }

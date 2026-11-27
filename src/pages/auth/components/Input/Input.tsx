@@ -1,4 +1,5 @@
 import './style.css';
+import { MdOutlineEmail } from 'react-icons/md';
 
 interface Props {
   labelText: string;
@@ -13,7 +14,12 @@ export default function Input(props: Props) {
 
   return (
     <div className="auth-input">
-      <label>{labelText}</label>
+      <div className="auth-content">
+        <div className="auth-icon">
+          <MdOutlineEmail />
+        </div>
+        <label>{labelText}</label>
+      </div>
       <input type={type} value={value} name={name} onChange={onChange} required />
     </div>
   );

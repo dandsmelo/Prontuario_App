@@ -9,8 +9,44 @@
     padding-left: 10px;
     border-radius: 5px;
     border-style: none;
-    border: 1px solid #0208ba;
+    border: 1px solid #dddd;
     transition: 0.25s;
-    font-size: 14px;
-    background-color: white;
+    background-color: #ffff;
+    appearance: none;
+    outline: none;
+
+    &:focus {
+        box-shadow: 0 0 0 3px rgba(91, 145, 167, 0.1);
+        border: 1px solid #0208ba;
+    }
+}
+
+.auth-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.auth-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    background-color: #d0d1f8;
+    border-radius: 5px;
+    width: max-content;
+}
+
+.auth-icon svg {
+    color: #0208ba;
+    fill: #0208ba;
+    font-size: 20px;
+}
+
+.auth-input label {
+    font-size: 15px;
+    font-weight: 500;
+    color: #171B35;
 }

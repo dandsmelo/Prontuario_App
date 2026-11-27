@@ -1,6 +1,7 @@
 import React from 'react';
 import './style.css';
 import { IoIosEyeOff, IoMdEye } from 'react-icons/io';
+import { RiLockPasswordLine } from 'react-icons/ri';
 
 interface Props {
   labelText: string;
@@ -14,8 +15,13 @@ export default function PasswordInput(props: Props) {
   const [showPassword, setShowPassword] = React.useState(false);
 
   return (
-    <div className="auth-input">
-      <label>{labelText}</label>
+    <div className="password-input">
+      <div className="password-content">
+        <div className="password-icon">
+          <RiLockPasswordLine />
+        </div>
+        <label>{labelText}</label>
+      </div>
       <div className="password-wrapper">
         <input
           type={showPassword ? 'text' : 'password'}
