@@ -44,8 +44,7 @@
     border-radius: 5px;
     background-color: #ffff;
     margin-top: 20px;
-    position: relative;
-    right: -1498px;
+    margin-left: auto;
     box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
