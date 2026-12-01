@@ -1,22 +1,71 @@
 .register-container {
   display: flex;
-  justify-content: center;
+  justify-content: space-around;
   align-items: center;
   height: 100vh;
-  background-color: white;
+  background: linear-gradient(270deg,
+      #c3cdf8 0%,
+      #f4f8fc 40%,
+      #ffffff 60%);
 }
 
-.register-container-form {
-  width: 50%;
-  margin: 0;
+.register-form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 850px;
+}
+
+.register-form-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+}
+
+.register-logo-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+
+.register-logo {
+  color: #1717D9;
+  font-weight: bold;
+  font-size: 35px;
+}
+
+.register-title {
+  font-weight: bold;
+  font-size: 30px;
+  color: #171B35;
+  width: 80%;
 }
 
 .register-form {
-  padding: 0;
-  width: 90%;
+  width: 80%;
   margin: 20px 0;
 }
 
+.register-image-container {
+  display: flex;
+  justify-content: center;
+}
+
 .register-image {
-  width: 650px;
+  max-width: 650px;
+}
+
+.register-link {
+  color: #1717D9;
+  font-size: 14px;;
+  width: 80%;
+}
+
+.register-link:hover {
+  color: #494949;
 }

@@ -1,5 +1,6 @@
 import './style.css';
 import { MdOutlineEmail } from 'react-icons/md';
+import { FiUser } from 'react-icons/fi';
 
 interface Props {
   labelText: string;
@@ -16,7 +17,7 @@ export default function Input(props: Props) {
     <div className="auth-input">
       <div className="auth-content">
         <div className="auth-icon">
-          <MdOutlineEmail />
+          {name === 'name' ? <FiUser style={{ fill: 'none' }} /> : <MdOutlineEmail />}
         </div>
         <label>{labelText}</label>
       </div>

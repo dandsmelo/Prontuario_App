@@ -43,43 +43,50 @@ const Register: React.FC = () => {
   return (
     <>
       <div className="register-container">
-        <div className="register-container-form">
-          <h1>Crie uma conta</h1>
-          <form className="register-form" onSubmit={handleRegister}>
-            <Input
-              labelText="Nome"
-              type="text"
-              name="name"
-              value={doctor.name}
-              onChange={handleChange}
-            />
-            <Input
-              labelText="Email"
-              type="email"
-              name="email"
-              value={doctor.email}
-              onChange={handleChange}
-            />
-            <PasswordInput
-              labelText="Senha"
-              value={doctor.password}
-              name="password"
-              onChange={handleChange}
-            />
-            <PasswordInput
-              labelText="Confirmar senha"
-              value={confirmPassword}
-              onChange={(e) => setConfirmPassword(e.target.value)}
-            />
-            <Button className="btn-register" type="submit">
-              Cadastre-se
-            </Button>
-            <br></br>
-          </form>
-          <Link to="/">Já tenho uma conta</Link>
+        <div className="register-form-container">
+          <div className="register-form-wrapper">
+            <div className="register-logo-content">
+              <h1 className="register-logo">Prontuário+</h1>
+            </div>
+            <h1 className="register-title">Crie uma conta</h1>
+            <form className="register-form" onSubmit={handleRegister}>
+              <Input
+                labelText="Nome"
+                type="text"
+                name="name"
+                value={doctor.name}
+                onChange={handleChange}
+              />
+              <Input
+                labelText="Email"
+                type="email"
+                name="email"
+                value={doctor.email}
+                onChange={handleChange}
+              />
+              <PasswordInput
+                labelText="Senha"
+                value={doctor.password}
+                name="password"
+                onChange={handleChange}
+              />
+              <PasswordInput
+                labelText="Confirmar senha"
+                value={confirmPassword}
+                onChange={(e) => setConfirmPassword(e.target.value)}
+              />
+              <Button className="btn-register" type="submit">
+                Cadastrar
+              </Button>
+              <br></br>
+            </form>
+            <Link to="/" className="register-link">
+              Já tenho uma conta
+            </Link>
+          </div>
         </div>
-        <div>
-          <img src={ImagemCadastro} className="register-image"></img>
+        <div className="register-image-container">
+          <img src={ImagemCadastro} className="register-image" />
         </div>
       </div>
     </>

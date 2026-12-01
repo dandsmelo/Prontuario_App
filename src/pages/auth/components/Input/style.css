@@ -12,6 +12,7 @@
     border: 1px solid #dddd;
     transition: 0.25s;
     background-color: #ffff;
+    font-size: 14px;
     appearance: none;
     outline: none;
 
@@ -42,6 +43,7 @@
 .auth-icon svg {
     color: #0208ba;
     fill: #0208ba;
+    stroke: #0208ba;
     font-size: 20px;
 }
 
