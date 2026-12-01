@@ -34,7 +34,6 @@ export default function AttendanceCard(props: Props) {
   return (
     <div className="card-container">
       <h4 className="card-title">{attendance.diagnosis}</h4>
-      <hr />
       <div className="card-section">
         <div className="card-date">
           <span>Data</span>
@@ -48,14 +47,14 @@ export default function AttendanceCard(props: Props) {
       <div className="card-button-section">
         <Button
           className="card-button"
-          width="135px"
+          width="max-content"
           onClick={() => downloadAttendanceReport(attendance._id!)}
         >
           Gerar relatório
         </Button>
         <Button
           className="card-button"
-          width="90px"
+          width="max-content"
           onClick={() => viewAttendance(attendance.patientId, attendance._id!)}
         >
           Abrir

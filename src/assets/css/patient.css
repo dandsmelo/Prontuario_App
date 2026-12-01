@@ -15,12 +15,18 @@
 }
 
 .btn-back-page {
-    font-size: 30px;
+    font-size: 35px;
     cursor: pointer;
     margin-left: 50px;
     position: fixed;
     margin-top: 46px;
     top: 1;
+    padding: 5px;
+    background-color: rgba(108, 131, 245, 0.5);
+    border-radius: 100%;
+    color: #0208ba;
+    fill: #0208ba;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .patient-header-wrapped {
@@ -38,7 +44,9 @@
 }
 
 .patient-name {
-    font-weight: 500;
+    font-weight: bold;
+    font-size: 28px;
+    color: #171B35;
 }
 
 .patient-case-type {
@@ -48,6 +56,10 @@
 
 .patient-section {
     margin-top: 50px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
 }
 
 .patient-input-section {
@@ -57,29 +69,36 @@
 }
 
 .patient-card-button {
-    background-color: white;
-    border-style: none;
+    background-color: #F4F6FC;
+    border: 1px solid #0208ba;
     padding: 10px;
     display: flex;
     border-radius: 5px;
-    width: 200px;
+    width: max-content;
+    margin-left: auto;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    font-size: 18px;
+    font-size: 15px;
     cursor: pointer;
     transition: 0.25s;
 }
 
+.patient-card-button p {
+    font-weight: 500;
+    color: #0208ba;
+}
+
 .patient-card-icon {
     font-size: 25px;
-    font-weight: 600;
+    color: #0208ba;
+    fill: #0208ba;
 }
 
 .patient-card-button:hover .patient-card-icon,
 .patient-card-button:hover p {
-    color: #0208ba;
-    fill: #0208ba;
+    color: #213547;
+    fill: #213547;
 }
 
 .patient-family-list {

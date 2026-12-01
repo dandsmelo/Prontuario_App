@@ -105,7 +105,7 @@ const Attendance: React.FC = () => {
       />
       <div className="attendance-container">
         <h1 className="attendance-header">Atendimento</h1>
-        <TitleSession title="Dados do paciente" width="175px" />
+        <TitleSession title="Dados do paciente" />
         <div className="attendance-input-section">
           <Input labelText="Nome" type="text" value={patient?.name} isDisabled />
           <Input
@@ -119,7 +119,7 @@ const Attendance: React.FC = () => {
           <Input labelText="Sexo" type="text" value={patient?.sex} isDisabled />
           <Input labelText="Idade" type="text" value={calculateAge(patient.birthDate)} isDisabled />
         </div>
-        <TitleSession title="Relatório" width="95px" />
+        <TitleSession title="Relatório" />
 
         <form onSubmit={saveAttendance}>
           <Input

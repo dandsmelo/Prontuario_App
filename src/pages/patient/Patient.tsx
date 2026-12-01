@@ -86,8 +86,6 @@ const Patient: React.FC = () => {
 
   const familySectionTitle = patient?.indexPatientId ? 'Caso índice' : 'Familiares';
 
-  const familyTitleWidth = patient?.indexPatientId ? '120px' : '105px';
-
   const handleEditPatient = (id: string) => {
     navigate(`/patientForm/${id}`);
   };
@@ -125,7 +123,9 @@ const Patient: React.FC = () => {
           <Button onClick={() => handleDeletePatient(patient._id!)}>Confirmar</Button>
         </div>
       </Modal>
-      <TopBar></TopBar>
+
+      <TopBar />
+
       <IoIosArrowDropleft
         onClick={handleReturnPage}
         className="btn-back-page"
@@ -180,12 +180,12 @@ const Patient: React.FC = () => {
           <Input labelText="Endereço" value={mountAddress(patient)} type="text" isDisabled />
         </div>
         <div className="patient-section">
-          <TitleSession title="Resumo clínico" width="145px" />
+          <TitleSession title="Resumo clínico" />
           <Input labelText="Diagnóstico" value={patient.diagnosis} type="text" isDisabled />
           <Input labelText="Observações" value={patient.summary} type="text" isDisabled />
         </div>
         <div className="patient-section">
-          <TitleSession title="Histórico" width="90px" />
+          <TitleSession title="Histórico" />
           <button
             className="patient-card-button"
             title="Novo atendimento"
@@ -204,7 +204,7 @@ const Patient: React.FC = () => {
         </div>
         {family.length > 0 ? (
           <div className="patient-section">
-            <TitleSession title={familySectionTitle} width={familyTitleWidth} />
+            <TitleSession title={familySectionTitle} />
             {family.map((f) => (
               <ul className="patient-family-list" onClick={() => handlePatientPage(f._id!)}>
                 <li className="patient-family-item">{f.name}</li>

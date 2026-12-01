@@ -17,4 +17,13 @@
     transition: 0.25s;
     font-size: 14px;
     background-color: white;
+    box-shadow: 0px 4px 4px rgba(25, 39, 75, 0.06);
+    border: 1px solid #E5E9F2;
+    appearance: none;
+    outline: none;
+
+    &:focus {
+        box-shadow: 0 0 0 3px rgba(91, 145, 167, 0.1);
+        border: 1px solid #0208ba;
+    }
 }
